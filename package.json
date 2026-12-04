@@ -35,7 +35,7 @@
     "node-abi": "^4.43.0",
     "node-gyp": "^13.1.0",
     "nw-gyp": "^3.6.8",
-    "tar": "^8.0.4",
+    "tar": "^8.0.5",
     "unzipper": "^0.12.5"
   },
   "devDependencies": {
